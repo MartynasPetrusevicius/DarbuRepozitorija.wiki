@@ -14,7 +14,7 @@
 
 [YouTube - Some first person gun animation practice](https://youtu.be/K2Jp5xCxRPw?si=qZZFwQInDyIEsNyU)
 
-<img src="https://x.com/RafisCornerSFM/status/1530957983768879106" width="480" height="270">
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/49b23491-b5ae-40e7-b9aa-d8837d39dee4" width="480" height="270">
 
 ## Images
 <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/018e1571-4f56-44c2-b2e6-0f39b186f1c2" width="480" height="270">
