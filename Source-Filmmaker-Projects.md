@@ -1,7 +1,5 @@
-# Viešas versijas galima rasti Youtube kanale: [RafisCornerSFM](https://www.youtube.com/@rafiscornersfm)
-
-## Animacijos
-
+# Animacijos
+## Viešos animacijos
 [YouTube - When the cat is impressive](https://youtu.be/867awW81UIY?si=eXfElUPXoF3s3mNs)
 
 <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/0b73811b-6fd5-4f65-8177-d234772a3c98" width="480" height="270">
@@ -20,3 +18,4 @@
 
 Komisijos:
 
+Viešas versijas galima rasti Youtube kanale: [RafisCornerSFM](https://www.youtube.com/@rafiscornersfm)
