@@ -6,15 +6,15 @@
 
 [YouTube - PAYDAY 2 Dallas weapon leak](https://youtu.be/nDNaUMO2WGs?si=Yd9DDfAqh85TYedT)
 
-![image](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/dd1002bd-0f7e-41d3-b92d-1fb2a83bdb3b)
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/dd1002bd-0f7e-41d3-b92d-1fb2a83bdb3b" width="480" height="270">
 
 [YouTube - Baby Gabriel (P-3 ULTRAKILL)](https://youtu.be/Od5hDEiLvxM?si=eGjqRLeL0MxoUHSe)
 
-![image](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/7a83c6c0-30bf-4473-b637-741ecf97aacb)
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/7a83c6c0-30bf-4473-b637-741ecf97aacb" width="480" height="270">
 
 [YouTube - Some first person gun animation practice](https://youtu.be/K2Jp5xCxRPw?si=qZZFwQInDyIEsNyU)
 
-![image](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/49b23491-b5ae-40e7-b9aa-d8837d39dee4)
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/49b23491-b5ae-40e7-b9aa-d8837d39dee4" width="480" height="270">
 
 Komisijos:
 
