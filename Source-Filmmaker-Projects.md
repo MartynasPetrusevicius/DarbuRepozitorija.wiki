@@ -2,7 +2,7 @@
 
 [YouTube - When the cat is impressive](https://youtu.be/867awW81UIY?si=eXfElUPXoF3s3mNs)
 
-<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/0b73811b-6fd5-4f65-8177-d234772a3c98" width="100" height="100">
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/0b73811b-6fd5-4f65-8177-d234772a3c98" width="960" height="540">
 
 [YouTube - PAYDAY 2 Dallas weapon leak](https://youtu.be/nDNaUMO2WGs?si=Yd9DDfAqh85TYedT)
 
