@@ -21,8 +21,15 @@
 
 <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/f8cddb43-5b80-4388-ab61-afc3ad300d6e" width="480" height="270">
 
-# Komisijos:
+# Commissions:
 
-<img src="https://x.com/RafisCornerSFM/status/1530957983768879106" width="480" height="270">
+<img src="https://x.com/RafisCornerSFM/status/153095798376887
+![1](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/8ce31111-9fb6-4b73-a265-fc831af22958)
+![2](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/dd9006f4-9337-499e-b74e-05726baf78a7)
+![3](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/e78da214-40c1-4489-9ec6-967d870381dd)
+![b](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/a477b40b-9f53-4c46-ae0a-514c6b119406)
+![a](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/adee939a-4b6c-4c0c-8bc5-86dff3b623a2)
+![aaa](https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/1ef4f899-d8d4-49aa-bb77-93fe8a7621d5)
+9106" width="480" height="270">
 
 Youtube channel: [RafisCornerSFM](https://www.youtube.com/@rafiscornersfm)
