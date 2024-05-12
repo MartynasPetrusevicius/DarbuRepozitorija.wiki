@@ -23,6 +23,6 @@
 
 # Komisijos:
 
-<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/f8cddb43-5b80-4388-ab61-afc3ad300d6e" width="480" height="270">
+<img src="https://x.com/RafisCornerSFM/status/1530957983768879106" width="480" height="270">
 
 Youtube channel: [RafisCornerSFM](https://www.youtube.com/@rafiscornersfm)
