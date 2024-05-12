@@ -24,12 +24,13 @@
 </p>
 
 # Commissions
-
-
+<section>
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/a5514bc2-6a69-49cb-ae0d-c060f85038fa" width="480" />
+  <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/8ce31111-9fb6-4b73-a265-fc831af22958" width="480" />
+</section>
 <p align="center">
-  <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/a5514bc2-6a69-49cb-ae0d-c060f85038fa" width="240" />
-  <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/8ce31111-9fb6-4b73-a265-fc831af22958" width="240" />
-  <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/dd9006f4-9337-499e-b74e-05726baf78a7" width="240" />
+  
+  <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/dd9006f4-9337-499e-b74e-05726baf78a7" width="480" />
   <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/e78da214-40c1-4489-9ec6-967d870381dd" width="480" />
   <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/a477b40b-9f53-4c46-ae0a-514c6b119406" width="480" />
   <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/adee939a-4b6c-4c0c-8bc5-86dff3b623a2" width="480" />
