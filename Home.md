@@ -1,1 +1,1 @@
-Welcome to the DarbuRepozitorija wiki!
+This is the public repository of the works done by Martynas Petrusevičius. Currently a student at the Kaunas University of Technology (KTU), studying for a Bachelors degree in Multimedia Technologies.
