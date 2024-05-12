@@ -1,5 +1,5 @@
-# Animacijos
-## Viešos animacijos
+# Animations
+## Public uploaded animations
 [YouTube - When the cat is impressive](https://youtu.be/867awW81UIY?si=eXfElUPXoF3s3mNs)
 
 <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/0b73811b-6fd5-4f65-8177-d234772a3c98" width="480" height="270">
@@ -15,6 +15,11 @@
 [YouTube - Some first person gun animation practice](https://youtu.be/K2Jp5xCxRPw?si=qZZFwQInDyIEsNyU)
 
 <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/49b23491-b5ae-40e7-b9aa-d8837d39dee4" width="480" height="270">
+
+## Images
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/018e1571-4f56-44c2-b2e6-0f39b186f1c2" width="480" height="270">
+
+<img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/f8cddb43-5b80-4388-ab61-afc3ad300d6e" width="480" height="270">
 
 Komisijos:
 
