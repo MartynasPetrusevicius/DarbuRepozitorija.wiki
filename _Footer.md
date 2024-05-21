@@ -1,1 +1,0 @@
-These are projects from 1+ years ago made in Source Filmmaker. I have sadly lost a lot of my older projects when buying a new pc but these newer ones reflect my skill better.
