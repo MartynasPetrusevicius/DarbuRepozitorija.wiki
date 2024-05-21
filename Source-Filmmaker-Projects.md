@@ -1,7 +1,7 @@
 # Personal projects
 ## Animations
 
-You can find my animations [here!](https://drive.google.com/drive/folders/1BsZKkVVnPorfOgItTaOrLWqzK6qbVdZB?usp=drive_link)
+Due to file size limitations I have uploaded my animations to my Google Drive. You can find my animations [here!](https://drive.google.com/drive/folders/1BsZKkVVnPorfOgItTaOrLWqzK6qbVdZB?usp=drive_link)
 
 ## Images
 
