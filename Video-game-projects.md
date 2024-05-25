@@ -19,7 +19,8 @@ NOTE: if viewing before the 28th of May, the build will look a bit diffrent than
 In the team I was the main programmer for the menus and UI.
 
 # Pastime Racing (Android app)
-## Pastime Racing is a clicker game for android themed about racing. You are set to build a project car, upgrading it, making it faster with the money you get from the clicker part of the game: a mechanic and race business. Most upgrades are locked behind races. In these races you are set against and opponent, if the player does nothing, the completion time will be the same as the project car menu says, but the player can make the car that bit faster if they succesfully press the gear shift button that appears for a short period of time. The loop goes on from here: win races, unlock and buy new upgrades, buy new car parts with the upgrades you unlock.
+## Quick summary
+Pastime Racing is a clicker game for android themed about racing. You are set to build a project car, upgrading it, making it faster with the money you get from the clicker part of the game: a mechanic and race business. Most upgrades are locked behind races. In these races you are set against and opponent, if the player does nothing, the completion time will be the same as the project car menu says, but the player can make the car that bit faster if they succesfully press the gear shift button that appears for a short period of time. The loop goes on from here: win races, unlock and buy new upgrades, buy new car parts with the upgrades you unlock.
 
 You can find a gameplay video of demo here! 
 NOTE: if viewing before the 27th of May, the build will look a bit diffrent than the final demo, I am still wrapping up the demo!
