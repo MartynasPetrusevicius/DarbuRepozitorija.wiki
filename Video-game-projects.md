@@ -2,7 +2,7 @@
 ## Quick summary
 This is a demo of an educational rogue-like meant to teach players about their immune system. Being a deck builder as well, the player collects allies from a deck of cards and places them on free blocks on the board. In the demo the player is able to play with Dendritic cells and Neutrophils, their functions (in game and in real life) are explained in the bestiary. The only enemy so far is the flu virus, they cause the player to lose by either getting to the end of the board and reducing the players health or by making them run out of placed allies and cards. If the player wins a board, they get to choose a boost that helps them in the upcoming boards. In this state the game is played infinitely, collecting boosts on each board win. Upon a loss, the boosts are lost and the game is reset.
 
-**You can find a gameplay video of the bestiary and tutorial [here!](https://drive.google.com/file/d/1w4oy0OGVEddXUpoNYDOTdxnTHIMDa0KW/view?usp=drive_link)**
+**You can find a gameplay video of the tutorial [here!](https://drive.google.com/file/d/1w4oy0OGVEddXUpoNYDOTdxnTHIMDa0KW/view?usp=drive_link)**
 <p align="center">
       <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/cd84a4c5-b05f-4201-96a8-974a4a68feda" width="480" height="270">
 </p>
