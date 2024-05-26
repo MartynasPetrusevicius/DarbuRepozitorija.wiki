@@ -25,7 +25,7 @@ For new players this menu will be all question marks. To unlock entries players 
       <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/42ed3752-f475-46bd-8368-0ac41351b504" width="480" height="270">
 </p>
 
-### Coding part
+### Miscellaneous coding tasks
 
 I was responsible for the functionality of the main menu: settings (sounds, resolution, fullscreen toggle, button changing), bestiary, play/quit buttons. In game I applied the animations for each character and when to play each action, made the blueprint and the first part of the tutorial (upon which other team members built the rest of the tutorial), found and either reported or fixed random bugs throughout the development.
 
@@ -42,6 +42,19 @@ NOTE: if viewing before the 28th of May, the build will look a bit diffrent than
 
 ## My part of the project
 In the team I was the main programmer for the menus and UI.
+
+### Miscellaneous coding tasks
+
+I was responsible for the functionality of the main menu: settings (sounds, fullscreen toggle, button changing) and play/quit buttons. I also made a dynamic timer that can be set to be either a countdown or a chronometer. If the timer is in countdown mode, it will turn yellow when it reaches half of the set value, after which the text will slowly become larger and larger, reaching its maximum size when the timer hits 0, the text also turns red. Making sure that the timer activates for all players on the sever upon hitting the trigger was also important.
+
+### Level design
+
+I was responsible for creating the prefabs for modular level start, middle and ending.
+<p align="center">
+      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/a88ed7cd-1b0f-43a9-a594-7a7bda2fd386" width="480" height="270">
+      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/3d0d2d68-aeab-4d3a-b567-256f90166183" width="480" height="270">
+      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/de598a08-3407-49c4-acb8-0032be78c19a" width="480" height="270">
+</p>
 
 # Pastime Racing (Android app)
 ## Quick summary
