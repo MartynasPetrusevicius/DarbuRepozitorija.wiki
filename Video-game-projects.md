@@ -24,7 +24,5 @@ Pastime Racing is a clicker game for android themed about racing. You are set to
 
 **You can find a gameplay video of demo [here!](https://drive.google.com/file/d/1k8Oe3A1QzBfiGX3w2XU0TCDTEV-Aienh/view?usp=drive_link)**
 
-NOTE: if viewing before the 27th of May, the build will look a bit diffrent than the final demo, I am still wrapping up the demo!
-
 ## My part of the project
-For this project I was the sole programmer and artist.
+For this project I was the sole programmer and artist. Other than programming, I made the art for the backgrounds of each activity and the custom orange buttons. Everything else was taken from credited sources that use the "Creative Commons" license.
