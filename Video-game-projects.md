@@ -43,10 +43,6 @@ NOTE: if viewing before the 28th of May, the build will look a bit diffrent than
 ## My part of the project
 In the team I was the main programmer for the menus and UI.
 
-### Miscellaneous coding tasks
-
-I was responsible for the functionality of the main menu: settings (sounds, fullscreen toggle, button changing) and play/quit buttons. I also made a dynamic timer that can be set to be either a countdown or a chronometer. If the timer is in countdown mode, it will turn yellow when it reaches half of the set value, after which the text will slowly become larger and larger, reaching its maximum size when the timer hits 0, the text also turns red. Making sure that the timer activates for all players on the sever upon hitting the trigger was also important.
-
 ### Level design
 
 I was responsible for creating the prefabs for modular level start, middle and ending.
@@ -55,6 +51,10 @@ I was responsible for creating the prefabs for modular level start, middle and e
       <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/3d0d2d68-aeab-4d3a-b567-256f90166183" width="480" height="270">
       <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/de598a08-3407-49c4-acb8-0032be78c19a" width="480" height="270">
 </p>
+
+### Miscellaneous coding tasks
+
+I was responsible for the functionality of the main menu: settings (sounds, fullscreen toggle, button changing) and play/quit buttons. I also made a dynamic timer that can be set to be either a countdown or a chronometer. If the timer is in countdown mode, it will turn yellow when it reaches half of the set value, after which the text will slowly become larger and larger, reaching its maximum size when the timer hits 0, the text also turns red. Making sure that the timer activates for all players on the sever upon hitting the trigger was also important.
 
 # Pastime Racing (Android app)
 ## Quick summary
@@ -67,3 +67,5 @@ Pastime Racing is a clicker game for android themed about racing. You are set to
 
 ## My part of the project
 For this project I was the sole programmer and artist. Other than programming, I made the art for the backgrounds of each activity and the custom orange buttons. Everything else was taken from credited sources that use the "Creative Commons" license.
+
+Each part is shown off in the demo seen above.
