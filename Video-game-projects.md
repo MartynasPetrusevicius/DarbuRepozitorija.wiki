@@ -27,7 +27,7 @@ For new players this menu will be all question marks. To unlock entries players 
 
 ### Miscellaneous coding tasks
 
-I was responsible for the functionality of the main menu: settings (sounds, resolution, fullscreen toggle, button changing), bestiary, play/quit buttons. In game I applied the animations for each character and when to play each action, made the blueprint and the first part of the tutorial (upon which other team members built the rest of the tutorial), found and either reported or fixed random bugs throughout the development.
+I was responsible for the functionality of the main menu: settings (sounds, resolution, fullscreen toggle, button changing), bestiary, play/quit buttons. In game I applied the animations for each character and when to play each action, made the first part of the tutorial (upon which other team members built the rest of the tutorial), found and either reported or fixed random bugs throughout development.
 
 # Trap Run
 ## Quick summary
