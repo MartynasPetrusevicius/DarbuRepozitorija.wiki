@@ -38,8 +38,6 @@ This is a demo of a multiplayer pvp third-person runner where 3 players are runn
       <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/bf43dc83-c73c-4d64-b691-60641a122f1e" width="480" height="270">
 </p>
 
-NOTE: if viewing before the 28th of May, the build will look a bit diffrent than the final demo, me and my team are still wrapping up the demo!
-
 ## My part of the project
 In the team I was the main programmer for the menus and UI.
 
