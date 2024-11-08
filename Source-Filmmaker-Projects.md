@@ -2,6 +2,7 @@
 ## Animations
 
 Due to file size limitations I have uploaded my animations to my Google Drive.
+Models and effects in this page were not made by me, available as part of Source Filmmaker, made by Valve Corporation.
 
 **You can find my animations [here!](https://drive.google.com/drive/folders/1BsZKkVVnPorfOgItTaOrLWqzK6qbVdZB?usp=drive_link)**
 
