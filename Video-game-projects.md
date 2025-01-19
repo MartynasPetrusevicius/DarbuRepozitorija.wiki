@@ -7,7 +7,7 @@ A Godot project aimed at learning both the engine and visual effects. This is a 
 ![image](https://github.com/user-attachments/assets/f6db0c23-944e-44d9-bb92-1a34bd0a686a)
 
 ## My part of the project
-For this project I was the sole programmer and artist. Non shader textures and some decorative models were taken from credited sources that allow public use or use the "Creative Commons" license.
+For this project I was the sole programmer and artist. Non-shader textures and some decorative models were taken from credited sources that allow non-commercial use or use the "Creative Commons" license.
 
 
 # Immuno Grid
