@@ -6,6 +6,10 @@ A Godot project aimed at learning both the engine and visual effects. This is a 
 
 ![image](https://github.com/user-attachments/assets/f6db0c23-944e-44d9-bb92-1a34bd0a686a)
 
+## My part of the project
+For this project I was the sole programmer and artist. Non shader textures and some decorative models were taken from credited sources that allow public use or use the "Creative Commons" license.
+
+
 # Immuno Grid
 ## Quick summary
 This is a demo of an educational rogue-like meant to teach players about their immune system. Being a deck builder as well, the player collects allies from a deck of cards and places them on free blocks on the board. In the demo the player is able to play with Dendritic cells and Neutrophils, their functions (in game and in real life) are explained in the bestiary. The only enemy so far is the flu virus, they cause the player to lose by either getting to the end of the board and reducing the players health or by making them run out of placed allies and cards. If the player wins a board, they get to choose a boost that helps them in the upcoming boards. In this state the game is played infinitely, collecting boosts on each board win. Upon a loss, the boosts are lost and the game is reset.
