@@ -1,3 +1,9 @@
+# Probably Weird Museum
+## Quick summary
+A Godot project aimed at learning both the engine and visual effects. This is a first person walking simulator set inside a museum that is still being built. There is no time limit or danger, stay as long or as little as you wish.
+
+**You can find a gameplay video [here!](https://drive.google.com/file/d/1JDlRjUw8vx3wjmNBpiQpYvabxx5YtmC2/view?usp=sharing)
+
 # Immuno Grid
 ## Quick summary
 This is a demo of an educational rogue-like meant to teach players about their immune system. Being a deck builder as well, the player collects allies from a deck of cards and places them on free blocks on the board. In the demo the player is able to play with Dendritic cells and Neutrophils, their functions (in game and in real life) are explained in the bestiary. The only enemy so far is the flu virus, they cause the player to lose by either getting to the end of the board and reducing the players health or by making them run out of placed allies and cards. If the player wins a board, they get to choose a boost that helps them in the upcoming boards. In this state the game is played infinitely, collecting boosts on each board win. Upon a loss, the boosts are lost and the game is reset.
