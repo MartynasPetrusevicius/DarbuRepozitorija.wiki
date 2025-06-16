@@ -1,6 +1,6 @@
 # Highland Highjack
 ## Quick summary
-This is a demo of a heist genre first-person shooter video game. The main goal is to rob a warehouse for all of its valuables while trying to survive an endless barrage of guards and police attempting to stop you. Before the heist, the player is able to build a loadout consisting of a set of skills, equipment, weapons, and their modifications. Each run of the heist is randomised - both the layout and objectives can be picked at random, currently adding up to 4 unique ways to experience the same level.
+This is a demo of a heist genre first-person shooter video game. The main goal is to rob a warehouse for all of its valuables while trying to survive an endless barrage of guards and police attempting to stop you. Before the heist, the player is able to build a loadout consisting of a set of skills, equipment, weapons, and their modifications. Each run of the heist is randomised - both the layout and objectives are picked at random, currently making up 4 unique ways to experience the same level.
 
 **You can find an edited preview of the game [here!](https://drive.google.com/file/d/1JnD1elM7sqHcxtKlzFYDNyndW5OeKWXu/view?usp=sharing)**
 <p align="center">
