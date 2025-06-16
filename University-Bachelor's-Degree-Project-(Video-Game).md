@@ -8,13 +8,14 @@ This is a demo of a first-person shooter heist genre video game. The main goal i
 </p>
 
 ## My part of the project
-In the team I was the project manager, lead animator, lead 3D modeler, 3D artist and assistant programmer. My main tasks were to create the enemy/friendly character models, give them animations and to either help out with or fix the scripts from other teammates, mostly finding and either reporting, or fixing bugs.
+For this project I was the sole developer. I created the 3D weapon, weapon modification and hand models and their animations seen in game.
 
 ### The models I've made and animated in game
 <p align="center">
-      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/2ad3ff67-c876-4aa3-bf27-9e467a8fd471" width="300" height="300">
-      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/658d0069-c002-4e2c-b95e-81ba39612acd" width="300" height="300">
-      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/2f4db039-d63b-4f15-8be7-174f0fe4544e" width="300" height="300">
+      <img src="https://github.com/user-attachments/assets/091ece6f-9a96-40b3-afc9-36957bdc7ed8" width="300" height="300">
+      <img src="https://github.com/user-attachments/assets/536537af-4dec-4f77-b2ea-0ccd2f9ae6a1" width="300" height="300">
+      <img src="https://github.com/user-attachments/assets/e71efb96-12d4-4e7d-8693-6af78caba25e" width="300" height="300">
+      <img src="https://github.com/user-attachments/assets/43f2b9ab-f903-4132-b61d-f5208fbd83b9" width="300" height="300">
 </p>
 
 ### Bestiary
