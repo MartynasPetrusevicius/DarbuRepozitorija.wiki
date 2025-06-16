@@ -12,17 +12,25 @@ For this project I was the sole developer. I created the 3D weapon, weapon modif
 
 ### The models I've made and animated in game
 <p align="center">
-      <img src="https://github.com/user-attachments/assets/091ece6f-9a96-40b3-afc9-36957bdc7ed8" width="300" height="300">
-      <img src="https://github.com/user-attachments/assets/536537af-4dec-4f77-b2ea-0ccd2f9ae6a1" width="300" height="300">
-      <img src="https://github.com/user-attachments/assets/e71efb96-12d4-4e7d-8693-6af78caba25e" width="300" height="300">
-      <img src="https://github.com/user-attachments/assets/43f2b9ab-f903-4132-b61d-f5208fbd83b9" width="300" height="300">
+      <img src="https://github.com/user-attachments/assets/091ece6f-9a96-40b3-afc9-36957bdc7ed8" width="848" height="480">
+      <img src="https://github.com/user-attachments/assets/536537af-4dec-4f77-b2ea-0ccd2f9ae6a1" width="848" height="480">
+      <img src="https://github.com/user-attachments/assets/e71efb96-12d4-4e7d-8693-6af78caba25e" width="848" height="480">
+      <img src="https://github.com/user-attachments/assets/43f2b9ab-f903-4132-b61d-f5208fbd83b9" width="848" height="480">
 </p>
 
-### Bestiary
+### Main menu
 
-For new players this menu will be all question marks. To unlock entries players need to either kill enemies or place friendly characters on the board. The bestiary also includes descriptions for each level, starting a new level will unlock the entry but for now there is only one level.
+The games main menu is stylised to look like a desktop, each part of the menu is an "app" with its own app icon. In the main menu the player is able to change the settings, select skills, their weapon and equipment loadout and buy modifications for the selected weapons.
 <p align="center">
-      <img src="https://github.com/MartynasPetrusevicius/DarbuRepozitorija/assets/169606108/42ed3752-f475-46bd-8368-0ac41351b504" width="480" height="270">
+      <img src="https://github.com/user-attachments/assets/5edf0d38-1548-4a05-bb3c-b1a586b984b9" width="480" height="270">
+</p>
+The skills menu currently has one skill tree. Each skill costs an ammount of xp (cost is displayed in the skills description), clicking it buys it, clicking it again refunds it. Each skill displays what is changes, by how much and if there is a condition that needs to be met for it to activate, all of which is shown with unique colors.
+<p align="center">
+      <img src="https://github.com/user-attachments/assets/a4a92d7e-9ca6-48e2-9482-7587e765270f" width="480" height="270">
+</p>
+The loadout menu displays all currently available for purchase primaries, secondaries and equipment. **While there is a functional money system that can remember what the player has bought previously, in this version, it was decided to give an unlimited ammount of money to the player so they are able to test out each weapon whenever they wish.**
+<p align="center">
+      <img src="https://github.com/user-attachments/assets/fd3bd54b-1882-4081-8a80-268045a47ad2" width="480" height="270">
 </p>
 
 ### Miscellaneous coding tasks
