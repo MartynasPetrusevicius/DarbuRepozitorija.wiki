@@ -7,7 +7,7 @@ This is a demo of a first-person shooter heist genre video game. The main goal i
       <img src="https://github.com/user-attachments/assets/21abc221-b9ce-4f9e-b5d3-f5f4a46caf31" width="480" height="270">
 </p>
 
-## The models I've made and animated in-game
+## In-Game model previews
 <p align="center">
       <img src="https://github.com/user-attachments/assets/091ece6f-9a96-40b3-afc9-36957bdc7ed8" width="848" height="480">
       <img src="https://github.com/user-attachments/assets/536537af-4dec-4f77-b2ea-0ccd2f9ae6a1" width="848" height="480">
