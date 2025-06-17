@@ -1,1 +1,1 @@
-This is the public repository of the works done by Martynas Petrusevičius. Currently a student at the Kaunas University of Technology (KTU), studying for a Bachelors degree in Multimedia Technologies.
+This is the public repository of the works done by Martynas Petrusevičius, a recent graduate from Kaunas University of Technology (KTU) with a bachelor's in Multimedia Technologies.
